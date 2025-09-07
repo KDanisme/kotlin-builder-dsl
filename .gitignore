@@ -1,0 +1,16 @@
+Thumbs.db
+.DS_Store
+/.gradle
+/gradle/wrapper/
+/.kotlin
+target/
+out/
+# *.iml
+# *.ipr
+# *.iws
+build/
+.direnv/
+.env
+
+/.attach_pid*
+.pre-commit-config.yaml

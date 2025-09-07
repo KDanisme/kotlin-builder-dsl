@@ -1,0 +1,37 @@
+[versions]
+kotest = "6.0.3"
+kotlin = "2.2.20"
+kotlin-compile-testing = "0.9.0"
+kotlin-logging = "7.0.13"
+kotlinpoet = "2.2.0"
+kotlinx-kover = "0.9.1"
+ksp = "2.2.20-2.0.3"
+pulumi = "1.16.1"
+pulumi-kubernetes = "4.23.0"
+pulumi-random = "4.18.3"
+stacktracedecoroutinator = "2.5.7"
+test-logger = "4.0.0"
+version-catalog-update = "1.0.0"
+
+[libraries]
+boms-kotest = { module = "io.kotest:kotest-bom", version.ref = "kotest" }
+boms-kotlin = { module = "org.jetbrains.kotlin:kotlin-bom", version.ref = "kotlin" }
+kotlin-compile-testing = { module = "dev.zacsweers.kctfork:core", version.ref = "kotlin-compile-testing" }
+kotlin-compile-testing-ksp = { module = "dev.zacsweers.kctfork:ksp", version.ref = "kotlin-compile-testing" }
+kotlin-logging = { module = "io.github.oshai:kotlin-logging-jvm", version.ref = "kotlin-logging" }
+kotlinpoet-ksp = { module = "com.squareup:kotlinpoet-ksp", version.ref = "kotlinpoet" }
+ksp-aa = { module = "com.google.devtools.ksp:symbol-processing-aa", version.ref = "ksp" }
+ksp-aa-embeddable = { module = "com.google.devtools.ksp:symbol-processing-aa-embeddable", version.ref = "ksp" }
+ksp-api = { module = "com.google.devtools.ksp:symbol-processing-api", version.ref = "ksp" }
+pulumi = { module = "com.pulumi:pulumi", version.ref = "pulumi" }
+pulumi-kubernetes = { module = "com.pulumi:kubernetes", version.ref = "pulumi-kubernetes" }
+pulumi-random = { module = "com.pulumi:random", version.ref = "pulumi-random" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-power-assert = { id = "org.jetbrains.kotlin.plugin.power-assert", version.ref = "kotlin" }
+kotlinx-kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kotlinx-kover" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+stacktracedecoroutinator = { id = "dev.reformator.stacktracedecoroutinator", version.ref = "stacktracedecoroutinator" }
+test-logger = { id = "com.adarshr.test-logger", version.ref = "test-logger" }
+version-catalog-update = { id = "nl.littlerobots.version-catalog-update", version.ref = "version-catalog-update" }
